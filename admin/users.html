@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Users — Mugasa Admin</title>
+<link rel="stylesheet" href="../assets/css/style.css"></head><body>
+
+<div class="admin-shell">
+  <aside class="sidebar">
+    <a href="../index.html" class="brand" style="color:#fff"><span class="brand-mark">
+        <img src="../assets/css/images/logo.jpg" alt="Mugasa's Locomodel">
+      </span>
+      <span>
+        Mugasa's
+        <small>Admin Page</small>
+      </span></a>
+    <div class="side-section">Overview</div><a href="dashboard.html" class="side-link">▦ Dashboard</a>
+    <div class="side-section">Manage</div>
+    <a href="products.html" class="side-link">📦 Products</a>
+    <a href="articles.html" class="side-link">📝 Articles</a>
+    <a href="users.html" class="side-link active">👥 Users</a>
+    <a href="transactions.html" class="side-link">💳 Transactions</a>
+    <div class="side-section">Account</div><a href="login.html" class="side-link">↩ Logout</a>
+  </aside>
+
+  <main class="admin-main">
+    <div class="admin-top">
+      <div><h1>User Management</h1><div class="muted">8,234 customers · 312 new this month</div></div>
+      <div class="flex"><input id="adminSearch" class="input" placeholder="Search users…" style="min-width:240px"><button class="btn btn-outline">Export</button></div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-head">
+        <div class="flex"><select class="select" style="width:auto"><option>All status</option><option>Active</option><option>Inactive</option></select></div>
+        <span class="muted">8,234 total</span>
+      </div>
+      <table class="table">
+        <thead><tr><th>Customer</th><th>Email</th><th>Orders</th><th>Total Spent</th><th>Last Order</th><th>Status</th><th></th></tr></thead>
+        <tbody>
+          <tr><td><div class="flex"><div class="avatar">A</div><b>Andi Pratama</b></div></td><td>andi@mail.com</td><td>5</td><td>Rp 1.435.000</td><td>Jun 5, 2026</td><td><span class="status active">● Active</span></td><td><button class="btn btn-sm btn-outline">View</button> <button class="btn btn-sm btn-ghost">Deactivate</button></td></tr>
+          <tr><td><div class="flex"><div class="avatar" style="background:#1aa260">B</div><b>Budi Santoso</b></div></td><td>budi@mail.com</td><td>3</td><td>Rp 825.000</td><td>Jun 5, 2026</td><td><span class="status active">● Active</span></td><td><button class="btn btn-sm btn-outline">View</button> <button class="btn btn-sm btn-ghost">Deactivate</button></td></tr>
+          <tr><td><div class="flex"><div class="avatar" style="background:#118EEA">C</div><b>Citra Dewi</b></div></td><td>citra@mail.com</td><td>2</td><td>Rp 645.000</td><td>Jun 4, 2026</td><td><span class="status active">● Active</span></td><td><button class="btn btn-sm btn-outline">View</button> <button class="btn btn-sm btn-ghost">Deactivate</button></td></tr>
+          <tr><td><div class="flex"><div class="avatar" style="background:#4C2A86">D</div><b>Dewi Lestari</b></div></td><td>dewi@mail.com</td><td>1</td><td>Rp 195.000</td><td>Jun 4, 2026</td><td><span class="status active">● Active</span></td><td><button class="btn btn-sm btn-outline">View</button> <button class="btn btn-sm btn-ghost">Deactivate</button></td></tr>
+          <tr><td><div class="flex"><div class="avatar" style="background:#d6322a">E</div><b>Eko Wibowo</b></div></td><td>eko@mail.com</td><td>0</td><td>Rp 0</td><td>—</td><td><span class="status inactive">● Inactive</span></td><td><button class="btn btn-sm btn-outline">View</button> <button class="btn btn-sm btn-primary">Activate</button></td></tr>
+        </tbody>
+      </table>
+      <div class="between mt-16"><span class="muted">Showing 1–5 of 8,234</span><div class="pagination" style="margin:0"><a href="#">‹</a><a class="active" href="#">1</a><a href="#">2</a><a href="#">3</a><a href="#">›</a></div></div>
+    </div>
+  </main>
+</div>
+<script src="../assets/js/main.js"></script></body></html>

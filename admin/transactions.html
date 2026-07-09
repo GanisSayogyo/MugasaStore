@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Transactions — Mugasa Admin</title>
+<link rel="stylesheet" href="../assets/css/style.css"></head><body>
+
+<div class="admin-shell">
+  <aside class="sidebar">
+    <a href="../index.html" class="brand" style="color:#fff"><span class="brand-mark">
+        <img src="../assets/css/images/logo.jpg" alt="Mugasa's Locomodel">
+      </span>
+      <span>
+        Mugasa's
+        <small>Admin Page</small>
+      </span></a>
+    <div class="side-section">Overview</div><a href="dashboard.html" class="side-link">▦ Dashboard</a>
+    <div class="side-section">Manage</div>
+    <a href="products.html" class="side-link">📦 Products</a>
+    <a href="articles.html" class="side-link">📝 Articles</a>
+    <a href="users.html" class="side-link">👥 Users</a>
+    <a href="transactions.html" class="side-link active">💳 Transactions</a>
+    <div class="side-section">Account</div><a href="login.html" class="side-link">↩ Logout</a>
+  </aside>
+
+  <main class="admin-main">
+    <div class="admin-top">
+      <div><h1>Transaction Management</h1><div class="muted">1,489 transactions · Rp 48.250.000 this month</div></div>
+      <div class="flex"><input id="adminSearch" class="input" placeholder="Search invoice / email…" style="min-width:240px"><button class="btn btn-outline">Export CSV</button></div>
+    </div>
+
+    <div class="stat-grid">
+      <div class="stat"><div class="ic">💰</div><div class="label">Revenue (month)</div><div class="value">Rp 48.2M</div><div class="delta">▲ 18%</div></div>
+      <div class="stat"><div class="ic">✅</div><div class="label">Paid</div><div class="value">1,312</div><div class="delta">88% rate</div></div>
+      <div class="stat"><div class="ic">⏳</div><div class="label">Pending</div><div class="value">94</div><div class="delta down">Needs verification</div></div>
+      <div class="stat"><div class="ic">⚠</div><div class="label">Failed</div><div class="value">83</div><div class="delta down">6% rate</div></div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-head">
+        <div class="flex">
+          <select class="select" style="width:auto"><option>All status</option><option>Paid</option><option>Pending</option><option>Failed</option></select>
+          <select class="select" style="width:auto"><option>All methods</option><option>QRIS</option><option>DANA</option><option>GoPay</option><option>OVO</option></select>
+          <input class="input" type="date" style="width:auto">
+        </div>
+      </div>
+      <table class="table">
+        <thead><tr><th><input type="checkbox"></th><th>Invoice</th><th>Customer</th><th>Items</th><th>Total</th><th>Method</th><th>Status</th><th>Date</th><th></th></tr></thead>
+        <tbody>
+          <tr><td><input type="checkbox"></td><td><b>INV-20260605-0042</b></td><td>andi@mail.com</td><td>3</td><td><b>Rp 935.000</b></td><td>QRIS</td><td><span class="status paid">● Paid</span></td><td>Jun 5, 2026</td><td><button class="btn btn-sm btn-outline">View</button></td></tr>
+          <tr><td><input type="checkbox"></td><td><b>INV-20260605-0041</b></td><td>budi@mail.com</td><td>1</td><td><b>Rp 285.000</b></td><td>DANA</td><td><span class="status paid">● Paid</span></td><td>Jun 5, 2026</td><td><button class="btn btn-sm btn-outline">View</button></td></tr>
+          <tr><td><input type="checkbox"></td><td><b>INV-20260604-0040</b></td><td>citra@mail.com</td><td>2</td><td><b>Rp 450.000</b></td><td>GoPay</td><td><span class="status pending">● Pending</span></td><td>Jun 4, 2026</td><td><button class="btn btn-sm btn-primary">Verify</button></td></tr>
+          <tr><td><input type="checkbox"></td><td><b>INV-20260604-0039</b></td><td>dewi@mail.com</td><td>1</td><td><b>Rp 195.000</b></td><td>OVO</td><td><span class="status paid">● Paid</span></td><td>Jun 4, 2026</td><td><button class="btn btn-sm btn-outline">View</button></td></tr>
+          <tr><td><input type="checkbox"></td><td><b>INV-20260603-0038</b></td><td>eko@mail.com</td><td>1</td><td><b>Rp 176.000</b></td><td>QRIS</td><td><span class="status failed">● Failed</span></td><td>Jun 3, 2026</td><td><button class="btn btn-sm btn-outline">View</button></td></tr>
+          <tr><td><input type="checkbox"></td><td><b>INV-20260603-0037</b></td><td>fajar@mail.com</td><td>2</td><td><b>Rp 530.000</b></td><td>DANA</td><td><span class="status pending">● Pending</span></td><td>Jun 3, 2026</td><td><button class="btn btn-sm btn-primary">Verify</button></td></tr>
+        </tbody>
+      </table>
+      <div class="between mt-16">
+        <div class="flex">
+          <select class="select" style="width:auto"><option>Bulk action…</option><option>Mark as Paid</option><option>Mark as Failed</option><option>Refund</option></select>
+          <button class="btn btn-outline btn-sm">Apply</button>
+        </div>
+        <div class="pagination" style="margin:0"><a href="#">‹</a><a class="active" href="#">1</a><a href="#">2</a><a href="#">3</a><a href="#">›</a></div>
+      </div>
+    </div>
+  </main>
+</div>
+<script src="../assets/js/main.js"></script></body></html>

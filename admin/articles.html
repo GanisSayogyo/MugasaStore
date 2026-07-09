@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Articles — Mugasa Admin</title>
+<link rel="stylesheet" href="../assets/css/style.css"></head><body>
+
+<div class="admin-shell">
+  <aside class="sidebar">
+    <a href="../index.html" class="brand" style="color:#fff"><span class="brand-mark">
+        <img src="../assets/css/images/logo.jpg" alt="Mugasa's Locomodel">
+      </span>
+      <span>
+        Mugasa's
+        <small>Admin Page</small>
+      </span></a>
+    <div class="side-section">Overview</div><a href="dashboard.html" class="side-link">▦ Dashboard</a>
+    <div class="side-section">Manage</div>
+    <a href="products.html" class="side-link">📦 Products</a>
+    <a href="articles.html" class="side-link active">📝 Articles</a>
+    <a href="users.html" class="side-link">👥 Users</a>
+    <a href="transactions.html" class="side-link">💳 Transactions</a>
+    <div class="side-section">Account</div><a href="login.html" class="side-link">↩ Logout</a>
+  </aside>
+
+  <main class="admin-main">
+    <div class="admin-top">
+      <div><h1>Article Management</h1><div class="muted">24 articles · 5 categories</div></div>
+      <div class="flex"><input id="adminSearch" class="input" placeholder="Search articles…" style="min-width:240px"><button class="btn btn-primary">+ New Article</button></div>
+    </div>
+
+    <div class="panel">
+      <table class="table">
+        <thead><tr><th>Title</th><th>Category</th><th>Author</th><th>Status</th><th>Updated</th><th></th></tr></thead>
+        <tbody>
+          <tr><td><b>Installing add-ons in TRS22</b></td><td>Tutorial</td><td>Mugasa</td><td><span class="status published">● Published</span></td><td>Jun 1, 2026</td><td><button class="btn btn-sm btn-outline">Edit</button> <button class="btn btn-sm btn-ghost" style="color:var(--danger)">Delete</button></td></tr>
+          <tr><td><b>CC206 13 Series add-on now available</b></td><td>News</td><td>Mugasa</td><td><span class="status published">● Published</span></td><td>May 24, 2026</td><td><button class="btn btn-sm btn-outline">Edit</button> <button class="btn btn-sm btn-ghost" style="color:var(--danger)">Delete</button></td></tr>
+          <tr><td><b>Choosing your first Indonesian route pack</b></td><td>Guide</td><td>Mugasa</td><td><span class="status published">● Published</span></td><td>May 10, 2026</td><td><button class="btn btn-sm btn-outline">Edit</button> <button class="btn btn-sm btn-ghost" style="color:var(--danger)">Delete</button></td></tr>
+          <tr><td><b>Performance tuning for high-detail consists</b></td><td>Guide</td><td>Mugasa</td><td><span class="status draft">● Draft</span></td><td>May 2, 2026</td><td><button class="btn btn-sm btn-outline">Edit</button> <button class="btn btn-sm btn-ghost" style="color:var(--danger)">Delete</button></td></tr>
+          <tr><td><b>Creating custom liveries for the CC205</b></td><td>Tutorial</td><td>Mugasa</td><td><span class="status published">● Published</span></td><td>Apr 22, 2026</td><td><button class="btn btn-sm btn-outline">Edit</button> <button class="btn btn-sm btn-ghost" style="color:var(--danger)">Delete</button></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="panel mt-24">
+      <h2>Create / Edit Article</h2>
+      <form data-validate>
+        <div class="grid grid-2" style="gap:14px">
+          <div class="field"><label>Title *</label><input class="input" required></div>
+          <div class="field"><label>Slug</label><input class="input" placeholder="installing-addons-trs22"></div>
+          <div class="field"><label>Category *</label><select class="select" required><option>Tutorial</option><option>News</option><option>Guide</option><option>Release Notes</option><option>Opinion</option></select></div>
+          <div class="field"><label>Status</label><select class="select"><option>Published</option><option>Draft</option></select></div>
+        </div>
+        <div class="field"><label>Cover image</label><input class="input" type="file"></div>
+        <div class="field"><label>Content (Markdown)</label><textarea class="textarea" style="min-height:240px"></textarea></div>
+        <div class="flex" style="justify-content:flex-end"><button class="btn btn-outline" type="button">Save as Draft</button><button class="btn btn-primary" type="submit">Publish</button></div>
+      </form>
+    </div>
+  </main>
+</div>
+<script src="../assets/js/main.js"></script></body></html>

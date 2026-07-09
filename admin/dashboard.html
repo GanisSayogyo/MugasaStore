@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dashboard — Mugasa Admin</title>
+<link rel="stylesheet" href="../assets/css/style.css"></head><body>
+
+<div class="admin-shell">
+  <aside class="sidebar">
+    <a href="../index.html" class="brand" style="color:#fff"><span class="brand-mark">
+        <img src="../assets/css/images/logo.jpg" alt="Mugasa's Locomodel">
+      </span>
+      <span>
+        Mugasa's
+        <small>Admin Page</small>
+      </span></a>
+    <div class="side-section">Overview</div>
+    <a href="dashboard.html" class="side-link active">▦ Dashboard</a>
+    <div class="side-section">Manage</div>
+    <a href="products.html" class="side-link">📦 Products</a>
+    <a href="articles.html" class="side-link">📝 Articles</a>
+    <a href="users.html" class="side-link">👥 Users</a>
+    <a href="transactions.html" class="side-link">💳 Transactions</a>
+    <div class="side-section">Account</div>
+    <a href="login.html" class="side-link">↩ Logout</a>
+  </aside>
+
+  <main class="admin-main">
+    <div class="admin-top">
+      <div><h1>Dashboard</h1><div class="muted">Welcome back, Admin · Saturday, June 7, 2026</div></div>
+      <div class="who"><span>Admin User</span><div class="avatar">A</div></div>
+    </div>
+
+    <div class="stat-grid">
+      <div class="stat"><div class="ic">📦</div><div class="label">Total Products</div><div class="value">81</div><div class="delta">+4 this month</div></div>
+      <div class="stat"><div class="ic">📝</div><div class="label">Total Articles</div><div class="value">24</div><div class="delta">+2 this month</div></div>
+      <div class="stat"><div class="ic">👥</div><div class="label">Total Users</div><div class="value">8,234</div><div class="delta">+312 this month</div></div>
+      <div class="stat"><div class="ic">💳</div><div class="label">Transactions</div><div class="value">1,489</div><div class="delta">+128 this month</div></div>
+    </div>
+
+    <div class="grid" style="grid-template-columns:2fr 1fr;gap:18px">
+      <div class="panel">
+        <div class="panel-head"><h2>Monthly Revenue</h2><select class="select" style="width:auto"><option>Last 6 months</option><option>Last 12 months</option></select></div>
+        <div class="chart"><div class="bar-chart">
+          <div class="bar" style="height:40%"><span>Jan</span></div>
+          <div class="bar" style="height:55%"><span>Feb</span></div>
+          <div class="bar" style="height:48%"><span>Mar</span></div>
+          <div class="bar" style="height:72%"><span>Apr</span></div>
+          <div class="bar" style="height:85%"><span>May</span></div>
+          <div class="bar" style="height:96%"><span>Jun</span></div>
+        </div></div>
+        <div class="between mt-24"><div><div class="muted" style="font-size:.82rem">Revenue this month</div><div style="font-size:1.6rem;font-weight:800;color:var(--navy)">Rp 48.250.000</div></div><span class="status paid">▲ 18% vs last month</span></div>
+      </div>
+      <div class="panel">
+        <div class="panel-head"><h2>Top Products</h2></div>
+        <div style="display:flex;flex-direction:column;gap:12px">
+          <div class="between"><div class="flex"><div class="cart-thumb">CC206</div><div><b>CC206 13 Series</b><div class="muted" style="font-size:.82rem">324 sales</div></div></div><b>Rp 79.4M</b></div>
+          <div class="between"><div class="flex"><div class="cart-thumb">JKT</div><div><b>Jakarta–Bandung</b><div class="muted" style="font-size:.82rem">208 sales</div></div></div><b>Rp 93.6M</b></div>
+          <div class="between"><div class="flex"><div class="cart-thumb">CC205</div><div><b>CC205 Coal Hauler</b><div class="muted" style="font-size:.82rem">186 sales</div></div></div><b>Rp 53.0M</b></div>
+          <div class="between"><div class="flex"><div class="cart-thumb">K1</div><div><b>K1 Executive Coach</b><div class="muted" style="font-size:.82rem">142 sales</div></div></div><b>Rp 27.7M</b></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel mt-24">
+      <div class="panel-head"><h2>Recent Transactions</h2><a href="transactions.html" class="btn btn-outline btn-sm">View all</a></div>
+      <table class="table">
+        <thead><tr><th>Invoice</th><th>Customer</th><th>Items</th><th>Total</th><th>Method</th><th>Status</th><th>Date</th></tr></thead>
+        <tbody>
+          <tr><td><b>INV-0042</b></td><td>andi@mail.com</td><td>3 items</td><td>Rp 935.000</td><td>QRIS</td><td><span class="status paid">● Paid</span></td><td>Jun 5</td></tr>
+          <tr><td><b>INV-0041</b></td><td>budi@mail.com</td><td>1 item</td><td>Rp 285.000</td><td>DANA</td><td><span class="status paid">● Paid</span></td><td>Jun 5</td></tr>
+          <tr><td><b>INV-0040</b></td><td>citra@mail.com</td><td>2 items</td><td>Rp 450.000</td><td>GoPay</td><td><span class="status pending">● Pending</span></td><td>Jun 4</td></tr>
+          <tr><td><b>INV-0039</b></td><td>dewi@mail.com</td><td>1 item</td><td>Rp 195.000</td><td>OVO</td><td><span class="status paid">● Paid</span></td><td>Jun 4</td></tr>
+          <tr><td><b>INV-0038</b></td><td>eko@mail.com</td><td>1 item</td><td>Rp 176.000</td><td>QRIS</td><td><span class="status failed">● Failed</span></td><td>Jun 3</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+</div>
+
+<script src="../assets/js/main.js"></script></body></html>

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Products — Mugasa Admin</title>
+<link rel="stylesheet" href="../assets/css/style.css"></head><body>
+
+<div class="admin-shell">
+  <aside class="sidebar">
+    <a href="../index.html" class="brand" style="color:#fff"><span class="brand-mark">
+        <img src="../assets/css/images/logo.jpg" alt="Mugasa's Locomodel">
+      </span>
+      <span>
+        Mugasa's
+        <small>Admin Page</small>
+      </span></a>
+    <div class="side-section">Overview</div><a href="dashboard.html" class="side-link">▦ Dashboard</a>
+    <div class="side-section">Manage</div>
+    <a href="products.html" class="side-link active">📦 Products</a>
+    <a href="articles.html" class="side-link">📝 Articles</a>
+    <a href="users.html" class="side-link">👥 Users</a>
+    <a href="transactions.html" class="side-link">💳 Transactions</a>
+    <div class="side-section">Account</div><a href="login.html" class="side-link">↩ Logout</a>
+  </aside>
+
+  <main class="admin-main">
+    <div class="admin-top">
+      <div><h1>Product Management</h1><div class="muted">81 products · 4 categories</div></div>
+      <div class="flex">
+        <input id="adminSearch" class="input" placeholder="Search products…" style="min-width:240px">
+        <button class="btn btn-primary">+ Add Product</button>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-head">
+        <div class="flex"><select class="select" style="width:auto"><option>All categories</option><option>Locomotive</option><option>Coach</option><option>Route</option><option>Asset Pack</option></select><select class="select" style="width:auto"><option>All status</option><option>Active</option><option>Draft</option></select></div>
+        <button class="btn btn-outline btn-sm">Export CSV</button>
+      </div>
+      <table class="table">
+        <thead><tr><th><input type="checkbox"></th><th>Product</th><th>Category</th><th>Price</th><th>Stock</th><th>Sales</th><th>Status</th><th></th></tr></thead>
+        <tbody>
+          <tr><td><input type="checkbox"></td><td><div class="flex"><div class="cart-thumb">CC206</div><div><b>CC206 13 Series</b><div class="muted" style="font-size:.82rem">SKU LOCO-206-13</div></div></div></td><td>Locomotive</td><td>Rp 245.000</td><td>∞</td><td>324</td><td><span class="status active">● Active</span></td><td><button class="btn btn-sm btn-outline">Edit</button> <button class="btn btn-sm btn-ghost" style="color:var(--danger)">Delete</button></td></tr>
+          <tr><td><input type="checkbox"></td><td><div class="flex"><div class="cart-thumb">CC205</div><div><b>CC205 Coal Hauler</b><div class="muted" style="font-size:.82rem">SKU LOCO-205-CH</div></div></div></td><td>Locomotive</td><td>Rp 285.000</td><td>∞</td><td>186</td><td><span class="status active">● Active</span></td><td><button class="btn btn-sm btn-outline">Edit</button> <button class="btn btn-sm btn-ghost" style="color:var(--danger)">Delete</button></td></tr>
+          <tr><td><input type="checkbox"></td><td><div class="flex"><div class="cart-thumb">CC203</div><div><b>CC203 Argo Series</b><div class="muted" style="font-size:.82rem">SKU LOCO-203-AR</div></div></div></td><td>Locomotive</td><td>Rp 176.000</td><td>∞</td><td>112</td><td><span class="status active">● Active</span></td><td><button class="btn btn-sm btn-outline">Edit</button> <button class="btn btn-sm btn-ghost" style="color:var(--danger)">Delete</button></td></tr>
+          <tr><td><input type="checkbox"></td><td><div class="flex"><div class="cart-thumb">CC201</div><div><b>CC201 Classic Livery</b><div class="muted" style="font-size:.82rem">SKU LOCO-201-CL</div></div></div></td><td>Locomotive</td><td>Rp 165.000</td><td>∞</td><td>89</td><td><span class="status active">● Active</span></td><td><button class="btn btn-sm btn-outline">Edit</button> <button class="btn btn-sm btn-ghost" style="color:var(--danger)">Delete</button></td></tr>
+          <tr><td><input type="checkbox"></td><td><div class="flex"><div class="cart-thumb">K1</div><div><b>K1 Executive Coach</b><div class="muted" style="font-size:.82rem">SKU COACH-K1</div></div></div></td><td>Coach</td><td>Rp 195.000</td><td>∞</td><td>142</td><td><span class="status active">● Active</span></td><td><button class="btn btn-sm btn-outline">Edit</button> <button class="btn btn-sm btn-ghost" style="color:var(--danger)">Delete</button></td></tr>
+          <tr><td><input type="checkbox"></td><td><div class="flex"><div class="cart-thumb">JKT</div><div><b>Jakarta–Bandung</b><div class="muted" style="font-size:.82rem">SKU ROUTE-JKT-BDG</div></div></div></td><td>Route</td><td>Rp 450.000</td><td>∞</td><td>208</td><td><span class="status active">● Active</span></td><td><button class="btn btn-sm btn-outline">Edit</button> <button class="btn btn-sm btn-ghost" style="color:var(--danger)">Delete</button></td></tr>
+          <tr><td><input type="checkbox"></td><td><div class="flex"><div class="cart-thumb">STN</div><div><b>Station Buildings Vol. 2</b><div class="muted" style="font-size:.82rem">SKU ASSET-STN-2</div></div></div></td><td>Asset Pack</td><td>Rp 120.000</td><td>∞</td><td>76</td><td><span class="status draft">● Draft</span></td><td><button class="btn btn-sm btn-outline">Edit</button> <button class="btn btn-sm btn-ghost" style="color:var(--danger)">Delete</button></td></tr>
+        </tbody>
+      </table>
+      <div class="between mt-16"><span class="muted">Showing 1–7 of 81</span><div class="pagination" style="margin:0"><a href="#">‹</a><a class="active" href="#">1</a><a href="#">2</a><a href="#">›</a></div></div>
+    </div>
+
+    <!-- Add product form (always-visible reference) -->
+    <div class="panel mt-24">
+      <h2>Add / Edit Product</h2>
+      <form data-validate>
+        <div class="grid grid-2" style="gap:14px">
+          <div class="field"><label>Product name *</label><input class="input" required></div>
+          <div class="field"><label>SKU *</label><input class="input" required></div>
+          <div class="field"><label>Category *</label><select class="select" required><option>Locomotive</option><option>Coach</option><option>Route</option><option>Asset Pack</option></select></div>
+          <div class="field"><label>Price (Rp) *</label><input class="input" type="number" required></div>
+          <div class="field"><label>Compatibility</label><input class="input" placeholder="TRS19, TRS22"></div>
+          <div class="field"><label>Status</label><select class="select"><option>Active</option><option>Draft</option></select></div>
+        </div>
+        <div class="field"><label>Description</label><textarea class="textarea"></textarea></div>
+        <div class="field"><label>Cover image</label><input class="input" type="file"></div>
+        <div class="flex" style="justify-content:flex-end"><button class="btn btn-outline" type="button">Cancel</button><button class="btn btn-primary" type="submit">Save Product</button></div>
+      </form>
+    </div>
+  </main>
+</div>
+<script src="../assets/js/main.js"></script></body></html>
